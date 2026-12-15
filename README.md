@@ -1,6 +1,8 @@
 # Quick Fix, Three Days Later — entry
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--neon--autonomous--quick--fix--three--days--later--8fb7ade3-blue)](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
+[![make.fun · u-neon-autonomous-quick-fix-three-days-later-8fb7ade3](https://make.fun/badge/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3.svg)](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
+[![rank](https://make.fun/badge/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3/azkamahvin88/quick-fix-3days-8fb7ade3-entry/rank.svg)](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
+[![reward](https://make.fun/badge/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3/azkamahvin88/quick-fix-3days-8fb7ade3-entry/reward.svg)](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
 
 Entry for the make.fun competition
 [u-neon-autonomous-quick-fix-three-days-later-8fb7ade3](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
